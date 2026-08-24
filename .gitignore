@@ -23,6 +23,9 @@
 # local backups written by scripts/shrink-storage-images.mjs
 /.backup/
 
+# local data exports (may contain PII)
+/exports/
+
 # misc
 .DS_Store
 *.pem
